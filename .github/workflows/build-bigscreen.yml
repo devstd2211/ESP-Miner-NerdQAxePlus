@@ -94,6 +94,6 @@ jobs:
       env:
         GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       run: |
-        gh release create "$VERSION_TAG" --prerelease --title "$VERSION_TAG" \
+        gh release create "$VERSION_TAG" --latest --title "$VERSION_TAG" \
           --notes "NerdQAxe++ clones with a 3.5\" 480x320 screen (layout below 16MB). OTA: esp-miner-$LABEL.bin, then www.bin. USB: the factory image (keeps no settings)." \
           out/esp-miner-$LABEL.bin out/www.bin out/esp-miner-factory-$LABEL-$VERSION_TAG.bin out/SHA256SUMS.txt
